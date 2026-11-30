@@ -25,7 +25,8 @@ button, input, textarea { font: inherit; }
 .site-header { background: var(--blue); border-bottom: 1px solid #1970c7; position: sticky; top: 0; z-index: 10; }
 .header-inner { min-height: 78px; display: flex; justify-content: space-between; align-items: center; gap: 28px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; flex-shrink: 0; }
-.brand-mark { display: grid; place-items: center; width: 43px; height: 43px; border-radius: 11px; background: var(--blue); color: var(--white); font-weight: 800; font-size: 19px; letter-spacing: -2px; }
+.brand-mark { display: grid; place-items: center; width: 43px; height: 43px; border-radius: 50%; overflow: hidden; background: var(--blue); color: var(--white); font-weight: 800; font-size: 19px; letter-spacing: -2px; }
+.brand-mark img { display: block; width: 70%; height: 100%; border-radius: 50%; object-fit: contain; }
 .brand-mark span { color: #c3d6e8; }
 .brand-copy { display: flex; flex-direction: column; line-height: 1.1; color: var(--white);font-weight:bold;}
 .brand-copy strong { font-size: 17px; letter-spacing: -.4px; }
