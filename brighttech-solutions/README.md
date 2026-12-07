@@ -1,18 +1,18 @@
-# BrightTech Solutions Website
+# BrightTech Solutions
 
-A responsive student project built with HTML5 and CSS3 only.
+A one-page website for a fictional IT company, built in plain HTML and CSS
+for [course name]. No JavaScript, no frameworks.
 
-## Files
-- `index.html` — website content and sections
-- `style.css` — layout, responsive styles, and blue-and-white theme
-- `images/` — locally stored SVG illustrations and placeholder portraits
+Sections: home, about, services (hardware, software, networking, IT
+support), team, products priced in GHS, and a contact form. There's also a
+"join our team" form in the team section.
 
-## Open the website
-Open `index.html` in a web browser. No installation or build process is required.
+To view it, open `index.html` in a browser. Images are in `images/`.
 
-## Before submitting
-- Replace sample employee names, bios, and placeholder portraits with your actual team details.
-- Replace example contact details with real company contact information.
-- Product prices are illustrative.
-- The team details and contact forms are HTML/CSS demonstrations. They do not store data or send messages.
-- Upload the project to a GitHub repository and enable GitHub Pages if required by your course.
+## Things to know
+
+Neither form sends anything. They only use the browser's built-in
+validation. The team members, prices and contact details are made up.
+
+[One honest line, e.g. "The nav doesn't collapse into a menu on phones;
+it just wraps."]
