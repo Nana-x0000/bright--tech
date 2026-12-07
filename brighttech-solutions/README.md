@@ -1,7 +1,7 @@
 # BrightTech Solutions
 
 A one-page website for a fictional IT company, built in plain HTML and CSS
-for [course name]. No JavaScript, no frameworks.
+for Web technology. No JavaScript, no frameworks.
 
 Sections: home, about, services (hardware, software, networking, IT
 support), team, products priced in GHS, and a contact form. There's also a
