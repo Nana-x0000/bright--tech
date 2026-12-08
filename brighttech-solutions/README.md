@@ -13,6 +13,3 @@ To view it, open `index.html` in a browser. Images are in `images/`.
 
 Neither form sends anything. They only use the browser's built-in
 validation. The team members, prices and contact details are made up.
-
-[One honest line, e.g. "The nav doesn't collapse into a menu on phones;
-it just wraps."]
